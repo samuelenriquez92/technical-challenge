@@ -1,0 +1,15 @@
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/bin/Debug/net10.0/DoublyLinkedListApp
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/bin/Debug/net10.0/DoublyLinkedListApp.deps.json
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/bin/Debug/net10.0/DoublyLinkedListApp.runtimeconfig.json
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/bin/Debug/net10.0/DoublyLinkedListApp.dll
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/bin/Debug/net10.0/DoublyLinkedListApp.pdb
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/obj/Debug/net10.0/DoublyLinkedListApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/obj/Debug/net10.0/DoublyLinkedListApp.AssemblyInfoInputs.cache
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/obj/Debug/net10.0/DoublyLinkedListApp.AssemblyInfo.cs
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/obj/Debug/net10.0/DoublyLinkedListApp.csproj.CoreCompileInputs.cache
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/obj/Debug/net10.0/DoublyLinkedListApp.sourcelink.json
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/obj/Debug/net10.0/DoublyLinkedListApp.dll
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/obj/Debug/net10.0/refint/DoublyLinkedListApp.dll
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/obj/Debug/net10.0/DoublyLinkedListApp.pdb
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/obj/Debug/net10.0/DoublyLinkedListApp.genruntimeconfig.cache
+/Users/samuel.enriquez/Prueba/doubly-linked-list/DoublyLinkedListApp/obj/Debug/net10.0/ref/DoublyLinkedListApp.dll

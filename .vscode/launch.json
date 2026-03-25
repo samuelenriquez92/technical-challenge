@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET Launch (console)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/DoublyLinkedListApp/bin/Debug/net10.0/DoublyLinkedListApp.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/DoublyLinkedListApp",
+            "console": "internalConsole",
+            "stopAtEntry": false
+        }
+    ]
+}

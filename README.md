@@ -40,5 +40,17 @@ Your code must be implemented to be as performant as possible. Additionally, be 
 
 - After finishing, upload the changes in a Pull Request, assign it to yourself and ensure you request review from any of the invited collaborators to your repository.
 
+# Execution Instructions
 
-**Good luck :)**
+To run the console app:
+
+1. Ensure you have [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) or later installed.
+2. Open a terminal and navigate to the `DoublyLinkedListApp` directory:
+   
+   cd DoublyLinkedListApp
+
+3. Build and run the application:
+   
+   dotnet run
+
+This will execute the example in `Program.cs` and demonstrate all required operations for the doubly linked list.
